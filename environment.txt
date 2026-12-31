@@ -1,0 +1,10 @@
+Versi lingkungan yang tercatat pada output notebook (bukan hasil rerun):
+Python 3.13.18
+NumPy 2.4.6
+pandas 2.2.3
+statsmodels 0.15.0
+scikit-learn 1.6.1
+
+Paket lain yang diimpor: scipy, matplotlib, IPython, threadpoolctl.
+Versi paket tersebut tidak tercatat pada output notebook; catat saat menjalankan ulang.
+Gunakan kernel IPython/Jupyter atau Colab untuk sel uji sensitivitas, yang mengakses sejarah eksekusi sel.

@@ -1,0 +1,10 @@
+# Versi yang tercatat pada output notebook (ketersediaan versi perlu dicek saat instalasi).
+numpy==2.4.6
+pandas==2.2.3
+statsmodels==0.15.0
+scikit-learn==1.6.1
+# Versi berikut tidak tercatat; pin ketika lingkungan asli berhasil dipastikan.
+scipy
+matplotlib
+ipython
+threadpoolctl
